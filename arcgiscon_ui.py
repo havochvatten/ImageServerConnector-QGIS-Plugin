@@ -144,6 +144,9 @@ class ImageItemWidget(QWidget):
     # Public function for adapting the widget size to the thumbnail image's dimensions. 
     # Where thumbnailDimensions is a list [width, height]
     def configureFromDimensions(self, width, height):
+
+        width = round(width)
+        height = round(height)
        
         sizePolicy = QSizePolicy(QSizePolicy.Fixed, QSizePolicy.Fixed)
         sizePolicy.setHorizontalStretch(0)
