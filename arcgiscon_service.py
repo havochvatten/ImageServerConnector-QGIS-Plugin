@@ -398,7 +398,7 @@ class EsriUpdateService(QtCore.QObject):
 
     def _adjustProgress(self, value):
         if not sip.isdeleted(self._progressBar):
-            self._progressBar.setValue(value)
+            self._progressBar.setValue(round(value))
         else:
             self._createMessageBarWidget()
 

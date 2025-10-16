@@ -247,7 +247,7 @@ class LayerDialogController(QObject):
 
     def scaleImage(self, filePath, width, height, scalar):
         pix = QPixmap(filePath)
-        pix = pix.scaled(width * scalar, height * scalar, Qt.KeepAspectRatio)
+        pix = pix.scaled(round(width * scalar), round(height * scalar), Qt.KeepAspectRatio)
         return pix
 
 
